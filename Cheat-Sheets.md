@@ -3,6 +3,8 @@
 ## Links and Docs
 [ShadCN Components](https://ui.shadcn.com/docs/components/accordion)
 
+[LiveKit](https://livekit.io/)
+
 ## Commands
 `npm run dev`
 - Run project in development
